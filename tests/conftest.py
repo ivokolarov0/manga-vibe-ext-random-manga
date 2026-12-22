@@ -7,8 +7,8 @@ with the app's Python, which has its packages:
     ../manga-vibe/.venv/bin/python -m pytest              (Linux/macOS)
 
 It uses the app's own test setup (tests/conftest.py: a temporary data folder and a small generated
-library). The plugin (the repo's folder with an __init__.py) is copied into that data folder's plugins/ folder before the app
-starts, so the app imports it exactly as an owner installs it.
+library). The plugin (the repo's folder with an __init__.py) is copied into that data folder's plugins/
+folder before the app starts, so the app imports it exactly as an owner installs it.
 """
 
 import os
