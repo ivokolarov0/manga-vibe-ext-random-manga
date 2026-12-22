@@ -1,0 +1,65 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Random manga\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "A button that opens a series picked at random"
+msgstr "Бутон, който отваря случайно избрана серия"
+
+msgid "Adds a Random series button to the library page, the Sidebar and the picked series' page"
+msgstr "Добавя бутон „Случайна поредица“ в библиотеката, в страничната лента и на страницата на избраната поредица"
+
+msgid "Can't decide what to read next? A button on the library page opens a series picked at random, and Pick another picks again."
+msgstr "Не можете да решите какво да четете? Бутон в библиотеката отваря случайно избрана поредица, а „Избери друга“ избира отново."
+
+msgid "Don't pick series whose reading status is Completed."
+msgstr "Да не избира поредици със състояние на четене „Прочетена“."
+
+msgid "Don't pick series whose reading status is Dropped."
+msgstr "Да не избира поредици със състояние на четене „Изоставена“."
+
+msgid "Exclude dropped manga"
+msgstr "Без изоставените манги"
+
+msgid "Exclude read manga"
+msgstr "Без прочетените манги"
+
+msgid "Nothing to pick: every series here is dropped."
+msgstr "Няма какво да се избере: всички поредици тук са изоставени."
+
+msgid "Nothing to pick: every series here is read or dropped."
+msgstr "Няма какво да се избере: всички поредици тук са прочетени или изоставени."
+
+msgid "Nothing to pick: every series here is read."
+msgstr "Няма какво да се избере: всички поредици тук са прочетени."
+
+msgid "Nothing to pick: there are no series here."
+msgstr "Няма какво да се избере: тук няма поредици."
+
+msgid "Open a series picked at random"
+msgstr "Отваря случайно избрана поредица"
+
+msgid "Open another series picked at random"
+msgstr "Отваря друга случайно избрана поредица"
+
+msgid "Pick another"
+msgstr "Избери друга"
+
+msgid "Random"
+msgstr "Случайна"
+
+msgid "Random manga"
+msgstr "Случайна манга"
+
+msgid "Random series"
+msgstr "Случайна поредица"
+
+msgid "Reads the library and your reading status; keeps nothing and connects to nothing"
+msgstr "Чете библиотеката и състоянието ви на четене; не пази нищо и не се свързва с нищо"
+
+msgid "This is the only series left to pick."
+msgstr "Това е единствената поредица, която може да се избере."

@@ -1,0 +1,65 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Random manga\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "A button that opens a series picked at random"
+msgstr "ランダムに選んだシリーズを開くボタン"
+
+msgid "Adds a Random series button to the library page, the Sidebar and the picked series' page"
+msgstr "ライブラリ、サイドバー、選ばれたシリーズのページに「ランダムなシリーズ」ボタンを追加します"
+
+msgid "Can't decide what to read next? A button on the library page opens a series picked at random, and Pick another picks again."
+msgstr "次に何を読むか迷ったら。ライブラリのボタンでランダムに選んだシリーズを開き、「別のを選ぶ」でもう一度選びます。"
+
+msgid "Don't pick series whose reading status is Completed."
+msgstr "読書状況が「読了」のシリーズは選びません。"
+
+msgid "Don't pick series whose reading status is Dropped."
+msgstr "読書状況が「中断」のシリーズは選びません。"
+
+msgid "Exclude dropped manga"
+msgstr "中断したマンガを除く"
+
+msgid "Exclude read manga"
+msgstr "読了したマンガを除く"
+
+msgid "Nothing to pick: every series here is dropped."
+msgstr "選べるものがありません: ここのシリーズはすべて中断しています。"
+
+msgid "Nothing to pick: every series here is read or dropped."
+msgstr "選べるものがありません: ここのシリーズはすべて読了か中断です。"
+
+msgid "Nothing to pick: every series here is read."
+msgstr "選べるものがありません: ここのシリーズはすべて読了です。"
+
+msgid "Nothing to pick: there are no series here."
+msgstr "選べるものがありません: ここにはシリーズがありません。"
+
+msgid "Open a series picked at random"
+msgstr "ランダムに選んだシリーズを開く"
+
+msgid "Open another series picked at random"
+msgstr "ランダムに別のシリーズを選んで開く"
+
+msgid "Pick another"
+msgstr "別のを選ぶ"
+
+msgid "Random"
+msgstr "ランダム"
+
+msgid "Random manga"
+msgstr "ランダムマンガ"
+
+msgid "Random series"
+msgstr "ランダムなシリーズ"
+
+msgid "Reads the library and your reading status; keeps nothing and connects to nothing"
+msgstr "ライブラリと読書状況を読み取ります。何も保存せず、どこにも接続しません"
+
+msgid "This is the only series left to pick."
+msgstr "選べるシリーズはこれだけです。"

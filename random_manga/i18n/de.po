@@ -1,0 +1,65 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Random manga\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "A button that opens a series picked at random"
+msgstr "Ein Knopf, der eine zufällig gewählte Serie öffnet"
+
+msgid "Adds a Random series button to the library page, the Sidebar and the picked series' page"
+msgstr "Fügt der Bibliothek, der Seitenleiste und der Seite der gezogenen Serie eine Schaltfläche „Zufällige Serie“ hinzu"
+
+msgid "Can't decide what to read next? A button on the library page opens a series picked at random, and Pick another picks again."
+msgstr "Du weißt nicht, was du als Nächstes lesen sollst? Eine Schaltfläche in der Bibliothek öffnet eine zufällig gezogene Serie, und „Andere ziehen“ zieht noch einmal."
+
+msgid "Don't pick series whose reading status is Completed."
+msgstr "Keine Serien mit dem Lesestatus „Gelesen“ ziehen."
+
+msgid "Don't pick series whose reading status is Dropped."
+msgstr "Keine Serien mit dem Lesestatus „Abgebrochen“ ziehen."
+
+msgid "Exclude dropped manga"
+msgstr "Abgebrochene Manga auslassen"
+
+msgid "Exclude read manga"
+msgstr "Gelesene Manga auslassen"
+
+msgid "Nothing to pick: every series here is dropped."
+msgstr "Nichts zu ziehen: Jede Serie hier ist abgebrochen."
+
+msgid "Nothing to pick: every series here is read or dropped."
+msgstr "Nichts zu ziehen: Jede Serie hier ist gelesen oder abgebrochen."
+
+msgid "Nothing to pick: every series here is read."
+msgstr "Nichts zu ziehen: Jede Serie hier ist gelesen."
+
+msgid "Nothing to pick: there are no series here."
+msgstr "Nichts zu ziehen: Hier gibt es keine Serien."
+
+msgid "Open a series picked at random"
+msgstr "Eine zufällig gezogene Serie öffnen"
+
+msgid "Open another series picked at random"
+msgstr "Eine andere zufällig gezogene Serie öffnen"
+
+msgid "Pick another"
+msgstr "Andere ziehen"
+
+msgid "Random"
+msgstr "Zufall"
+
+msgid "Random manga"
+msgstr "Zufälliger Manga"
+
+msgid "Random series"
+msgstr "Zufällige Serie"
+
+msgid "Reads the library and your reading status; keeps nothing and connects to nothing"
+msgstr "Liest die Bibliothek und deinen Lesestatus; speichert nichts und verbindet sich mit nichts"
+
+msgid "This is the only series left to pick."
+msgstr "Das ist die einzige Serie, die noch gezogen werden kann."
